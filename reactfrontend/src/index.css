@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background: #f8fcfa;
+  color: #222;
+}
+
+a {
+  color: #009688;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #00796b;
+  text-decoration: underline;
+}
+
+
+.card {
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  border: none;
+  margin: 10px;
+}
+
+input, textarea, select {
+  border-radius: 8px !important;
+  border: 1px solid #b2dfdb !important;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #009688 !important;
+  outline: none;
+  box-shadow: 0 0 0 2px #b2dfdb55;
+}
+
+label {
+  font-weight: 500;
+  color: #00796b;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #009688;
+  letter-spacing: 0.5px;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #e0f2f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #b2dfdb;
+  border-radius: 4px;
+}
+
+.nav-link-anim {
+  color: #e0f2f1 !important;
+  position: relative;
+  transition: color 0.2s;
+}
+.nav-link-anim::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #fff;
+  transition: width 0.3s;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+.nav-link-anim:hover {
+  color: #fff !important;
+}
+.nav-link-anim:hover::after {
+  width: 100%;
+}
+
+.btn,
+.btn-primary,
+.btn-success,
+.btn-secondary {
+  background: #009688 !important;
+  color: #fff !important;
+  border: 2px solid #009688 !important;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  margin: 4px;
+}
+
+.btn:hover,
+.btn-primary:hover,
+.btn-success:hover,
+.btn-secondary:hover {
+  background: #fff !important;
+  color: #009688 !important;
+  border: 2px solid #009688 !important;
+  box-shadow: 0 4px 16px rgba(0,150,136,0.12);
+}
+
+.btn-danger {
+  background: #e57373 !important;
+  color: #fff !important;
+  border: 2px solid #e57373 !important;
+}
+.btn-danger:hover {
+  background: #fff !important;
+  color: #e57373 !important;
+  border: 2px solid #e57373 !important;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px);}
+  to { opacity: 1; transform: none;}
+}
+.card, .resume-section {
+  animation: fadeInUp 0.7s cubic-bezier(.23,1.01,.32,1) both;
+}
+
+div[style*="display: inline-flex"] > div[style*="box-shadow"] {
+  transform: scale(0.85);
+  margin: 0 auto;
+}
